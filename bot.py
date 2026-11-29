@@ -10,7 +10,7 @@ from telebot import types
 
 TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 if not TOKEN:
-    raise RuntimeError("TELEGRAM_BOT_TOKEN FadeHost Environment’da sozlanmagan!")
+    raise RuntimeError("TELEGRAM_BOT_TOKEN sozlanmagan")
 ADMIN_ID = 8342113115
 bot = telebot.TeleBot(TOKEN)
 
